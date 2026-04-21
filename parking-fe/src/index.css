@@ -1,0 +1,10 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: #f7f7f7;
+  color: #111;
+}
+
+#root {
+  min-height: 100vh;
+}

@@ -1,0 +1,47 @@
+.app {
+  max-width: 980px;
+  margin: 24px auto;
+  padding: 16px;
+  text-align: left;
+}
+
+.hint {
+  margin-bottom: 16px;
+}
+
+.toolbar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+input {
+  flex: 1;
+  min-width: 200px;
+  padding: 8px;
+}
+
+button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.message {
+  min-height: 24px;
+  margin: 0 0 12px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid #d4d4d4;
+  padding: 8px;
+}
+
+td button {
+  margin-right: 6px;
+}
